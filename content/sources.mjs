@@ -1,0 +1,130 @@
+// Every source the site cites. In page text, cite one with [[id]].
+// date is the publish date shown on the source, or the date it was read when it shows none.
+export default {
+  cap: {
+    title: "Center for American Progress, America's Licensed Child Care Deserts",
+    short: "Center for American Progress",
+    date: "Apr 29, 2026",
+    url: "https://www.americanprogress.org/article/americas-licensed-child-care-deserts/",
+  },
+  axios: {
+    title: "Axios, Nearly half of families with young kids live in a child care desert",
+    short: "Axios",
+    date: "Apr 29, 2026",
+    url: "https://www.axios.com/2026/04/29/child-care-daycare-working-parents",
+  },
+  ffyf: {
+    title: "First Five Years Fund, 2026 Idaho state fact sheet",
+    short: "First Five Years Fund",
+    date: "2026",
+    url: "https://www.ffyf.org/wp-content/uploads/2026/07/FFYF_2026_ID.pdf",
+  },
+  statesman: {
+    title: "Idaho Statesman (republished by The Spokesman-Review), Idaho day care remains a struggle",
+    short: "Idaho Statesman",
+    date: "Jun 10, 2025",
+    url: "https://www.spokesman.com/stories/2025/jun/10/idaho-day-care-remains-a-struggle-why-boise-says-i",
+  },
+  wonder: {
+    title: "Wonderschool, What's the Cost of Daycare in Idaho in 2026?",
+    short: "Wonderschool",
+    date: "Jan 24, 2026",
+    url: "https://www.wonderschool.com/blog/family-resources/whats-the-cost-of-daycare-in-idaho-in-2026",
+  },
+  dhwprov: {
+    title: "Idaho Department of Health and Welfare, Becoming a Child Care Provider",
+    short: "Idaho DHW",
+    date: "updated May 27, 2026",
+    url: "https://healthandwelfare.idaho.gov/providers/child-care-providers/becoming-child-care-provider",
+  },
+  code1102: {
+    title: "Idaho Code 39-1102, Definitions",
+    short: "Idaho Code 39-1102",
+    date: "read Dec 2026",
+    url: "https://legislature.idaho.gov/statutesrules/idstat/Title39/T39CH11/SECT39-1102",
+  },
+  code1114: {
+    title: "Idaho Code 39-1114, Limited applications",
+    short: "Idaho Code 39-1114",
+    date: "read Dec 2026",
+    url: "https://legislature.idaho.gov/statutesrules/idstat/Title39/T39CH11/SECT39-1114",
+  },
+  boise: {
+    title: "City of Boise, Childcare Services Updates",
+    short: "City of Boise",
+    date: "read Dec 2026",
+    url: "https://www.cityofboise.org/departments/city-clerk/childcare-services-updates/",
+  },
+  capsun: {
+    title: "Idaho Capital Sun, Gov. Little signs bill deregulating child care facilities",
+    short: "Idaho Capital Sun",
+    date: "Mar 27, 2025",
+    url: "https://idahocapitalsun.com/2025/03/27/gov-little-signs-bill-deregulating-child-care-facilities-to-address-idahos-shortage/",
+  },
+  iccp: {
+    title: "Idaho Department of Health and Welfare, Idaho Child Care Program",
+    short: "Idaho DHW",
+    date: "updated Aug 3, 2026",
+    url: "https://healthandwelfare.idaho.gov/services-programs/children-families/idaho-child-care-program",
+  },
+  iccpapply: {
+    title: "Idaho Department of Health and Welfare, Apply for Child Care Assistance",
+    short: "Idaho DHW",
+    date: "updated Sep 30, 2025",
+    url: "https://healthandwelfare.idaho.gov/services-programs/children-families/apply-child-care-assistance",
+  },
+  dhwnews: {
+    title: "Idaho Department of Health and Welfare, DHW will resume applications to Idaho Child Care Program in January",
+    short: "Idaho DHW",
+    date: "Nov 14, 2024",
+    url: "https://healthandwelfare.idaho.gov/news/dhw-will-resume-applications-idaho-child-care-program-january",
+  },
+  ednews: {
+    title: "Idaho Education News, Early learning funding remains a challenge for Idaho providers, families",
+    short: "Idaho Education News",
+    date: "Jun 21, 2026",
+    url: "https://www.idahoednews.org/school-funding/early-learning-funding-remains-a-challenge-for-idaho-providers-families/",
+  },
+  dhwfind: {
+    title: "Idaho Department of Health and Welfare, Find Quality Child Care",
+    short: "Idaho DHW",
+    date: "updated Apr 11, 2025",
+    url: "https://healthandwelfare.idaho.gov/services-programs/children-families/find-quality-child-care",
+  },
+  stars: {
+    title: "IdahoSTARS, Parents",
+    short: "IdahoSTARS",
+    date: "read Dec 2026",
+    url: "https://www.idahostars.org/parents",
+  },
+  kivi: {
+    title: "Idaho News 6 (KIVI), Treasure Valley parents struggling to secure child care amid daycare staffing shortages",
+    short: "Idaho News 6",
+    date: "Jan 17, 2022",
+    url: "https://kivitv.com/news/treasure-valley-parents-struggling-to-secure-child-care-amid-daycare-staffing-shortages",
+  },
+  kivi24: {
+    title: "Idaho News 6 (KIVI), More childcare is on the way in Idaho",
+    short: "Idaho News 6",
+    date: "Mar 29, 2024",
+    url: "https://www.kivitv.com/west-boise/more-childcare-is-on-the-way-in-idaho",
+  },
+  taskforce: {
+    title: "City of Boise, Childcare Task Force report",
+    short: "City of Boise task force",
+    date: "2021",
+    url: "https://www.cityofboise.org/media/13452/childcare-taskforce-report.pdf",
+  },
+  bsu: {
+    title: "Boise State University Children's Center, Frequently Asked Questions",
+    short: "Boise State Children's Center",
+    date: "read Dec 2026",
+    url: "https://www.boisestate.edu/childrenscenter/prospective-families/frequently-asked-questions/",
+  },
+  shrm: {
+    title: "SHRM, Annual dependent care FSA limit increase for 2026",
+    short: "SHRM",
+    date: "Jul 16, 2025",
+    url: "https://www.shrm.org/topics-tools/news/benefits-compensation/annual-dependent-care-fsa-limit-increase-2026",
+  },
+};

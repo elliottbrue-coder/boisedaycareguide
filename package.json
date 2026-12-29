@@ -1,0 +1,12 @@
+{
+  "name": "boisedaycareguide",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Boise Daycare Guide: answers to the questions Boise-area parents ask about child care.",
+  "scripts": {
+    "build": "node build.mjs",
+    "preview": "node build.mjs && npx --yes serve dist"
+  },
+  "engines": { "node": ">=18" }
+}
