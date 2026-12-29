@@ -1,7 +1,7 @@
 // Site-wide settings. Edit these, then run: npm run build
 export default {
   name: "Boise Daycare Guide",
-  url: "https://boisedaycareguide.com",
+  url: "https://www.boisedaycareguide.com",
   description:
     "Plain answers to the questions Boise-area parents ask about finding child care: waitlists, costs, home daycare rules, help paying, and where the shortages are. Every fact has a dated source.",
   region: "Boise metro and Treasure Valley, Idaho (Ada and Canyon counties)",
