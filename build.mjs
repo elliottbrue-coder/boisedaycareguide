@@ -39,7 +39,7 @@ const consent = "By sending this form, you agree that we may share these details
 function spotForm(heading, path, level = "h2") {
   const tag = level;
   const form = site.tallyFormId
-    ? `<iframe data-tally-src="https://tally.so/embed/${esc(site.tallyFormId)}?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1" loading="lazy" width="100%" height="600" frameborder="0" title="Find me a spot form"></iframe>
+    ? `<div class="formcard"><iframe data-tally-src="https://tally.so/embed/${esc(site.tallyFormId)}?alignLeft=1&hideTitle=1&dynamicHeight=1" loading="lazy" width="100%" height="600" frameborder="0" title="Find me a spot form"></iframe></div>
 <noscript><p><a href="https://tally.so/r/${esc(site.tallyFormId)}">Open the Find me a spot form</a></p></noscript>`
     : `<p class="note">The sign-up form is not connected yet. For help today, dial 2-1-1 to reach an IdahoSTARS child care referral specialist.</p>`;
   return `<section class="spot band" id="find-a-spot" aria-label="Find me a spot"><div class="wrap">
